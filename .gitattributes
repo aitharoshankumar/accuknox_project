@@ -1,0 +1,2 @@
+kubectl filter=lfs diff=lfs merge=lfs -text
+k8/mainfest/minikube-linux-amd64 filter=lfs diff=lfs merge=lfs -text

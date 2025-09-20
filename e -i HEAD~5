@@ -1,0 +1,233 @@
+[33mcommit f4244486f16555d227355867a1289240a9ff0465[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: root <root@ip-172-31-25-238.us-east-2.compute.internal>
+Date:   Sat Sep 20 13:14:25 2025 +0000
+
+    Ignore large binaries
+
+[33mcommit e498d9252f95364e3a51ab4c49f5440ca5c6381f[m
+Author: root <root@ip-172-31-25-238.us-east-2.compute.internal>
+Date:   Sat Sep 20 13:01:30 2025 +0000
+
+    Add large binaries via Git LFS
+
+[33mcommit 14ca616827aec5f37e03beae27b14f12ef81dccc[m
+Author: root <root@ip-172-31-25-238.us-east-2.compute.internal>
+Date:   Sat Sep 20 13:01:03 2025 +0000
+
+    Ignore large binaries
+
+[33mcommit 590f3f660b9ac0291e27939d104123a07cd9821b[m
+Author: root <root@ip-172-31-25-238.us-east-2.compute.internal>
+Date:   Sat Sep 20 12:58:36 2025 +0000
+
+    Ignore large binaries
+
+[33mcommit 44db8edea2b084a4b880dc33a6ae3b447413e1fb[m
+Author: root <root@ip-172-31-25-238.us-east-2.compute.internal>
+Date:   Sat Sep 20 12:58:26 2025 +0000
+
+    Remove large binaries
+
+[33mcommit 84559ecf03e3899ad23da21ce1293c38084d822b[m
+Author: root <root@ip-172-31-25-238.us-east-2.compute.internal>
+Date:   Sat Sep 20 12:55:55 2025 +0000
+
+    Your message
+
+[33mcommit 9f986d0f7b0cfc2a549af45cf2c47b58cfc0965a[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Aitha roshan <139679677+Roshankumar3@users.noreply.github.com>
+Date:   Fri Sep 19 15:17:50 2025 +0530
+
+    Create system_monitor.sh
+    
+    Commit system_monitor.sh
+
+[33mcommit 4e497036aa6b2f46e8d6316e8bf89ba8c8526ae3[m
+Author: Aitha roshan <139679677+Roshankumar3@users.noreply.github.com>
+Date:   Fri Sep 19 15:16:27 2025 +0530
+
+    Create loganalyzer.sh
+    
+    Commit loganalyzer.sh
+
+[33mcommit d3f6871e6890d8ad6e8f7eaa2b43caacdc86b62f[m
+Author: Aitha roshan <139679677+Roshankumar3@users.noreply.github.com>
+Date:   Fri Sep 19 15:09:59 2025 +0530
+
+    Create kubectl.sha256
+    
+    Commit kubectl.sha256
+    
+    command use sha256sum /usr/local/bin/kubectl
+
+[33mcommit 2fd67b96da8aaf1a4fd79f9c11e0a011995e7b92[m
+Author: Aitha roshan <139679677+Roshankumar3@users.noreply.github.com>
+Date:   Fri Sep 19 15:02:37 2025 +0530
+
+    Create error_log.txt
+    
+    Commit error_log.txt
+
+[33mcommit 497c2a047bd69b2609add1a2680870c29c3576ae[m
+Author: Aitha roshan <139679677+Roshankumar3@users.noreply.github.com>
+Date:   Fri Sep 19 15:01:51 2025 +0530
+
+    Create backup_data.sh
+    
+    Commit backup_data.sh
+
+[33mcommit 20881763dca72c18757abec0e39396498ad53bf1[m
+Author: Aitha roshan <139679677+Roshankumar3@users.noreply.github.com>
+Date:   Fri Sep 19 13:06:58 2025 +0530
+
+    Update README.md
+    
+    Commit changes
+
+[33mcommit b6160bc99852f8d825b478397b73ff481612a413[m
+Author: Aitha roshan <139679677+Roshankumar3@users.noreply.github.com>
+Date:   Fri Sep 19 12:51:56 2025 +0530
+
+    Update kubernetes
+    
+    kubernetes commands commit changes
+
+[33mcommit 1f26a91bfa9042dca6521298e56486a9975ec913[m
+Author: Aitha roshan <139679677+Roshankumar3@users.noreply.github.com>
+Date:   Fri Sep 19 12:44:37 2025 +0530
+
+    Update README.md
+
+[33mcommit 664b374f2680dd93096ddb83bba0e106d3d57a3f[m
+Author: Aitha roshan <139679677+Roshankumar3@users.noreply.github.com>
+Date:   Fri Sep 19 12:40:20 2025 +0530
+
+    Create kubernetes
+    
+    Command for linux, docker & kubernetes
+
+[33mcommit 101c569e2d7e451aaa97fedde5cfc3f1cf91bfce[m
+Author: Aitha roshan <139679677+Roshankumar3@users.noreply.github.com>
+Date:   Fri Sep 19 12:35:54 2025 +0530
+
+    Update deployment.yml
+
+[33mcommit dec5680c4cec3a479f14b6176b9cd8507d02db48[m
+Author: Aitha roshan <139679677+Roshankumar3@users.noreply.github.com>
+Date:   Thu Sep 18 15:03:14 2025 +0530
+
+    Update Dockerfile
+    
+    Commit Changes Dockerfile
+
+[33mcommit a14342146c0968e59a54c78586c6d92b736d73fe[m
+Author: Aitha roshan <139679677+Roshankumar3@users.noreply.github.com>
+Date:   Thu Sep 18 14:59:21 2025 +0530
+
+    Update Dockerfile
+    
+    Commit changes Dockerfile
+
+[33mcommit 7f88e987b64c75cc2387dd3f52a8767885d39653[m
+Author: Aitha roshan <139679677+Roshankumar3@users.noreply.github.com>
+Date:   Thu Sep 18 14:55:44 2025 +0530
+
+    Create Dockerfile
+    
+    Commit changes Dockerfile
+
+[33mcommit b3ebaa8cd4d0e5f71d070574bfcca56d9c7c173e[m
+Author: Aitha roshan <139679677+Roshankumar3@users.noreply.github.com>
+Date:   Thu Sep 18 14:54:25 2025 +0530
+
+    Create service.yaml
+    
+    Commit chnages service.yaml
+
+[33mcommit fc783db55aa3cf269bd11f4811ca3fec10ae48de[m
+Author: Aitha roshan <139679677+Roshankumar3@users.noreply.github.com>
+Date:   Thu Sep 18 14:53:34 2025 +0530
+
+    Create ingress.yaml
+    
+    Commit changes ingress.yaml
+
+[33mcommit 94ccecbddc5a39be12ce83080cb1b628ed5ebe44[m
+Author: Aitha roshan <139679677+Roshankumar3@users.noreply.github.com>
+Date:   Thu Sep 18 14:52:28 2025 +0530
+
+    Create deployment.yml
+    
+    Commit changes deployment.yml
+
+[33mcommit 128d59763eb9f59ac8b479d976ec2e334355b8d4[m
+Author: Aitha roshan <139679677+Roshankumar3@users.noreply.github.com>
+Date:   Thu Sep 18 14:51:01 2025 +0530
+
+    Create ci.yaml
+    
+    Commit changes ci.yaml
+
+[33mcommit 32b220c9deecb46d621f6c849599d838b39ad488[m
+Author: Rahul Jadhav <nyrahul@gmail.com>
+Date:   Wed Jun 4 09:05:05 2025 +0530
+
+    Update README.md
+
+[33mcommit 5c3e9062921db32b904a74f03d8e6d1d552bcec4[m
+Author: Rahul Jadhav <nyrahul@gmail.com>
+Date:   Tue Apr 16 11:59:10 2024 +0530
+
+    Update README.md
+
+[33mcommit fb35aadb79deb57650a3cf07674c0ac7ce97ee01[m
+Author: Rahul Jadhav <nyrahul@gmail.com>
+Date:   Mon Jan 15 13:15:55 2024 +0530
+
+    Update README.md
+
+[33mcommit d774dc73ffe523ebbaf50fe32837a35a5b2daf89[m
+Author: Rahul Jadhav <nyrahul@gmail.com>
+Date:   Mon Jan 15 13:13:57 2024 +0530
+
+    Update README.md
+
+[33mcommit 5c511c9b4a7577d0a02f24c70f1b5c2fed2b5642[m
+Author: Rahul Jadhav <nyrahul@gmail.com>
+Date:   Mon Jan 15 13:11:04 2024 +0530
+
+    Update README.md
+
+[33mcommit bfbd5217ac5a3b682ed1917f1d3cdd77acdbac4d[m
+Author: Rahul Jadhav <nyrahul@gmail.com>
+Date:   Mon Jan 15 13:10:23 2024 +0530
+
+    Update README.md
+
+[33mcommit eb1272a2b9e10c4086c5af57376a84a21e65086e[m
+Author: Rahul Jadhav <nyrahul@gmail.com>
+Date:   Thu Mar 16 11:05:03 2023 +0530
+
+    Update README.md
+
+[33mcommit 2c52ef01fa27b91878bd31aff8b83a908ac5b8c0[m
+Author: Rahul Jadhav <nyrahul@gmail.com>
+Date:   Wed Mar 15 17:59:37 2023 +0530
+
+    initial files
+    
+    Signed-off-by: Rahul Jadhav <nyrahul@gmail.com>
+
+[33mcommit abeafbae00462ccfc26dc0850b564c833a4599ff[m
+Author: Rahul Jadhav <nyrahul@gmail.com>
+Date:   Wed Mar 15 17:53:44 2023 +0530
+
+    initial files
+    
+    Signed-off-by: Rahul Jadhav <nyrahul@gmail.com>
+
+[33mcommit c9d1033dff0353b8b4fb217dd2ce9674aea1cae8[m
+Author: Rahul Jadhav <nyrahul@gmail.com>
+Date:   Wed Mar 15 17:52:58 2023 +0530
+
+    Initial commit
